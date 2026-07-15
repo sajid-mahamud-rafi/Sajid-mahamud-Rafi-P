@@ -6,10 +6,12 @@ import Projects from "./components/Projects";
 import Playground from "./components/Playground";
 import Experience from "./components/Experience";
 import Contact from "./components/Contact";
+import AuthGate from "./components/AuthGate";
 import { DEVELOPER_PROFILE } from "./data";
 import { ArrowUp, Terminal, Heart, Github, Linkedin, Mail } from "lucide-react";
 
 export default function App() {
+  const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
   const [showScrollTop, setShowScrollTop] = useState(false);
 
@@ -24,6 +26,7 @@ export default function App() {
 
   // IntersectionObserver to sync scrolling with active nav item
   useEffect(() => {
+    if (!isAuthenticated) return;
     const sections = ["home", "about", "projects", "playground", "experience", "contact"];
     const observers = sections.map((sectionId) => {
       const element = document.getElementById(sectionId);
@@ -49,7 +52,7 @@ export default function App() {
         if (obs) obs.observer.unobserve(obs.element);
       });
     };
-  }, []);
+  }, [isAuthenticated]);
 
   const handleSectionScroll = (sectionId: string) => {
     const element = document.getElementById(sectionId);
@@ -63,10 +66,20 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
+  const handleLogout = () => {
+    sessionStorage.removeItem("alex_portfolio_authenticated");
+    setIsAuthenticated(false);
+    window.scrollTo({ top: 0 });
+  };
+
+  if (!isAuthenticated) {
+    return <AuthGate onUnlock={() => setIsAuthenticated(true)} />;
+  }
+
   return (
     <div className="bg-neutral-950 min-h-screen text-white font-sans antialiased selection:bg-indigo-500/30 selection:text-white">
       {/* Dynamic Header / Navigation */}
-      <Navigation activeSection={activeSection} onSectionClick={handleSectionScroll} />
+      <Navigation activeSection={activeSection} onSectionClick={handleSectionScroll} onLogout={handleLogout} />
 
       {/* Main Sections */}
       <main>

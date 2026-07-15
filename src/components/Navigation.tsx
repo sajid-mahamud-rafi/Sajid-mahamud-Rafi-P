@@ -1,14 +1,15 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
-import { Terminal, Menu, X, Github, Linkedin, Mail } from "lucide-react";
+import { Terminal, Menu, X, Github, Linkedin, Mail, LogOut } from "lucide-react";
 import { DEVELOPER_PROFILE } from "../data";
 
 interface NavigationProps {
   activeSection: string;
   onSectionClick: (sectionId: string) => void;
+  onLogout?: () => void;
 }
 
-export default function Navigation({ activeSection, onSectionClick }: NavigationProps) {
+export default function Navigation({ activeSection, onSectionClick, onLogout }: NavigationProps) {
   const [scrollProgress, setScrollProgress] = useState(0);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
@@ -137,6 +138,16 @@ export default function Navigation({ activeSection, onSectionClick }: Navigation
           >
             let_chat()
           </button>
+          {onLogout && (
+            <button
+              id="logout-btn"
+              onClick={onLogout}
+              className="p-2 bg-neutral-900 hover:bg-red-950/40 hover:text-red-400 text-neutral-400 border border-white/5 rounded-lg transition-all cursor-pointer"
+              title="Sign Out / Lock Session"
+            >
+              <LogOut size={14} />
+            </button>
+          )}
         </div>
 
         {/* Mobile Menu Button */}
@@ -204,13 +215,28 @@ export default function Navigation({ activeSection, onSectionClick }: Navigation
                     <Mail size={18} />
                   </a>
                 </div>
-                <button
-                  id="mobile-hire-me-btn"
-                  onClick={() => handleNavClick("contact")}
-                  className="px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg text-xs font-mono font-medium cursor-pointer"
-                >
-                  let_chat()
-                </button>
+                <div className="flex items-center gap-2">
+                  <button
+                    id="mobile-hire-me-btn"
+                    onClick={() => handleNavClick("contact")}
+                    className="px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg text-xs font-mono font-medium cursor-pointer"
+                  >
+                    let_chat()
+                  </button>
+                  {onLogout && (
+                    <button
+                      id="mobile-logout-btn"
+                      onClick={() => {
+                        setIsMobileMenuOpen(false);
+                        onLogout();
+                      }}
+                      className="p-2 bg-neutral-900 hover:bg-red-950/40 text-neutral-400 hover:text-red-400 rounded-lg border border-white/5 cursor-pointer flex items-center justify-center"
+                      title="Sign Out"
+                    >
+                      <LogOut size={16} />
+                    </button>
+                  )}
+                </div>
               </div>
             </div>
           </motion.div>
