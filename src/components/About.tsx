@@ -96,10 +96,7 @@ export default function About() {
                   <span className="text-neutral-500">METRICS:</span>
                   <span>{DEVELOPER_PROFILE.personalInfo.height} / {DEVELOPER_PROFILE.personalInfo.weight}</span>
                 </div>
-                <div className="flex justify-between border-b border-white/5 pb-1.5">
-                  <span className="text-neutral-500">NID_HASH:</span>
-                  <span className="text-neutral-400">{DEVELOPER_PROFILE.personalInfo.nidNo}</span>
-                </div>
+
                 <div className="pt-1.5 text-left">
                   <span className="text-neutral-500 block mb-0.5">RESIDENCE:</span>
                   <span className="text-neutral-400 text-[10px] leading-relaxed block">
