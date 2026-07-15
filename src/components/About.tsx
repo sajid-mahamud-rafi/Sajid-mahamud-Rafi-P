@@ -50,21 +50,63 @@ export default function About() {
           {/* Bio Column */}
           <div className="lg:col-span-5 space-y-6">
             <h3 className="text-xl font-bold text-white font-sans tracking-tight">
-              Bridging aesthetics and systems
+              Bridging visual media & computer logic
             </h3>
             <p className="text-sm text-neutral-400 leading-relaxed">
-              I began my engineering journey with a simple query: Why should websites feel static? My work centers around making interfaces fluid, physics-based, and satisfying to navigate while maintaining meticulous architectural standards.
+              I began my academic journey at the Govt. Graphic Arts Institute, learning how shapes, grid alignments, and typography construct an aesthetic space. Moving into Computer Science and Technology, I combined design principles with algorithmic reasoning.
             </p>
             <p className="text-sm text-neutral-400 leading-relaxed">
-              Today, I specialize in engineering accessible design systems and fine-tuning React layout engines to keep repaint profiles clean. I believe a front-end developer's craft lies in the details that users feel, even if they can't explicitly name them.
+              Today, I focus on building responsive digital layouts, processing basic programming scripts, and organizing complex administrative workflows. I believe technical structure should meet creative presentation in every digital tool.
             </p>
             
-            {/* Visual Callout */}
-            <div className="p-5 rounded-xl bg-neutral-900/60 border border-white/5 font-mono text-xs text-indigo-300 leading-normal flex items-start gap-3">
-              <span className="text-indigo-500 font-bold">&gt;_</span>
-              <span>
-                "A perfect UI is not one with the most decorative ornaments, but one where every pixel, gesture, and event listener is placed with complete utility and elegance."
-              </span>
+            {/* Personal Dossier Registry */}
+            <div className="rounded-xl border border-white/5 bg-neutral-900/40 overflow-hidden shadow-xl">
+              <div className="px-4 py-3 border-b border-white/5 bg-neutral-950/40 flex justify-between items-center">
+                <span className="font-mono text-[10px] text-indigo-400 font-bold uppercase tracking-wider">
+                  &gt;_ IDENTITY_PROFILE.json
+                </span>
+                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              </div>
+              <div className="p-4 space-y-2.5 font-mono text-[11px] text-neutral-300">
+                <div className="flex justify-between border-b border-white/5 pb-1.5">
+                  <span className="text-neutral-500">FULL_NAME:</span>
+                  <span className="text-white font-bold">{DEVELOPER_PROFILE.name}</span>
+                </div>
+                <div className="flex justify-between border-b border-white/5 pb-1.5">
+                  <span className="text-neutral-500">PARENTAL:</span>
+                  <span className="text-neutral-400">S/O {DEVELOPER_PROFILE.personalInfo.fatherName}</span>
+                </div>
+                <div className="flex justify-between border-b border-white/5 pb-1.5">
+                  <span className="text-neutral-500">D_O_B:</span>
+                  <span>{DEVELOPER_PROFILE.personalInfo.dob}</span>
+                </div>
+                <div className="flex justify-between border-b border-white/5 pb-1.5">
+                  <span className="text-neutral-500">NATIONALITY:</span>
+                  <span>{DEVELOPER_PROFILE.personalInfo.nationality}</span>
+                </div>
+                <div className="flex justify-between border-b border-white/5 pb-1.5">
+                  <span className="text-neutral-500">RELIGION:</span>
+                  <span>{DEVELOPER_PROFILE.personalInfo.religion}</span>
+                </div>
+                <div className="flex justify-between border-b border-white/5 pb-1.5">
+                  <span className="text-neutral-500">BLOOD_GROUP:</span>
+                  <span className="text-emerald-400 font-bold">{DEVELOPER_PROFILE.personalInfo.bloodGroup}</span>
+                </div>
+                <div className="flex justify-between border-b border-white/5 pb-1.5">
+                  <span className="text-neutral-500">METRICS:</span>
+                  <span>{DEVELOPER_PROFILE.personalInfo.height} / {DEVELOPER_PROFILE.personalInfo.weight}</span>
+                </div>
+                <div className="flex justify-between border-b border-white/5 pb-1.5">
+                  <span className="text-neutral-500">NID_HASH:</span>
+                  <span className="text-neutral-400">{DEVELOPER_PROFILE.personalInfo.nidNo}</span>
+                </div>
+                <div className="pt-1.5 text-left">
+                  <span className="text-neutral-500 block mb-0.5">RESIDENCE:</span>
+                  <span className="text-neutral-400 text-[10px] leading-relaxed block">
+                    {DEVELOPER_PROFILE.personalInfo.presentAddress}
+                  </span>
+                </div>
+              </div>
             </div>
           </div>
 

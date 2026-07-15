@@ -13,9 +13,10 @@ export default function Hero({ onExploreClick }: HeroProps) {
   const [isDeleting, setIsDeleting] = useState(false);
   
   const roles = [
-    "Creative Frontend Engineer",
-    "UI Performance Specialist",
-    "Design System Architect"
+    "Computer Science Specialist",
+    "Govt. Graphic Arts Student",
+    "Responsive Web Developer",
+    "Logical Systems Engineer"
   ];
 
   // Typing effect

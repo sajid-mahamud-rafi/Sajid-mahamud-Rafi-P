@@ -1,220 +1,212 @@
 import { Project, Skill, ExperienceItem, PlaygroundPreset, VisitorMessage } from './types';
 
 export const DEVELOPER_PROFILE = {
-  name: "Alex Rivera",
-  role: "Creative Frontend Engineer",
-  location: "San Francisco, CA (Available Remote)",
-  tagline: "Engineering fluidity, crafting precision.",
-  bio: "I build high-fidelity interactive user interfaces that bridge the gap between flawless visual design and high-performance engineering. Specialized in animation physics, performant real-time visualization, and robust design systems.",
-  experienceYears: 6,
-  projectsCompleted: 34,
-  coffeeConsumed: 1240,
+  name: "Faysal Mahmud",
+  role: "Computer Science & Technology Specialist",
+  location: "Manikganj, Dhaka, Bangladesh (Available Remote)",
+  tagline: "Engineering responsive architectures, translating design into flawless applications.",
+  bio: "I am a Computer Science & Technology scholar studying at Govt. Graphic Arts Institute. Passionate about building interactive, type-safe web applications, structured systems, and performance-driven solutions. I bridge the gap between creative visual media and robust computing paradigms.",
+  experienceYears: 3,
+  projectsCompleted: 12,
+  coffeeConsumed: 450,
   githubUrl: "https://github.com",
   linkedinUrl: "https://linkedin.com",
-  email: "alex.rivera.dev@example.com",
-  phone: "+1 (555) 234-5678",
+  email: "faysal80905@gmail.com",
+  phone: "01919059571",
+  personalInfo: {
+    fatherName: "Hanif Ali",
+    motherName: "Bilkis Begum",
+    dob: "25-06-2006",
+    nationality: "Bangladeshi (By Birth)",
+    maritalStatus: "Unmarried",
+    religion: "Islam",
+    weight: "60 kg",
+    height: "5'-8\"",
+    bloodGroup: "A+ (Positive)",
+    nidNo: "8718668802",
+    presentAddress: "Vill: Baira, P/O: Baira, P/S: Singair, Dist: Manikganj",
+    permanentAddress: "Vill: Baira, P/O: Baira, P/S: Singair, Dist: Manikganj"
+  },
   philosophies: [
     {
-      title: "Design System Thinking",
-      description: "Code should reflect visual tokens perfectly. I build modular, atomic components designed for consistency, extensibility, and semantic compliance."
+      title: "Creative Technical Confluence",
+      description: "With my academic background at the Govt. Graphic Arts Institute, I treat layouts as an active canvas. Typography, visual balance, and clean structure are as essential as execution speed."
     },
     {
-      title: "Sub-60FPS Animation Physics",
-      description: "Linear interpolations look mechanical. I leverage spring physics, gestures, and GPU-accelerated layers to craft organic, human-feeling interfaces."
+      title: "Intense Milestones Management",
+      description: "I possess high-fidelity self-assessment qualities: independent problem-solving, trustworthy team collaboration, and excellent time management even under unusual or intense milestone pressures."
     },
     {
-      title: "Extreme Performance Hygiene",
-      description: "I obsess over layout thrashing, repaint cycles, bundle sizes, and memoization trees. Interfaces must be butter-smooth even on low-end devices."
+      title: "Rigorous Educational Growth",
+      description: "Currently pursuing a Diploma-In-Engineering in Computer Science, bridging fundamental programming (C, web structures) into modular modern frameworks like React and TypeScript."
     }
   ]
 };
 
 export const SKILLS_DATA: Skill[] = [
   // Core Technologies
-  { name: "TypeScript", level: 95, category: "core", iconName: "Code2", description: "Type-safe system engineering, custom generics, utility types, and advanced compiler configurations." },
-  { name: "JavaScript (ESNext)", level: 98, category: "core", iconName: "FileJson", description: "Asynchronous task scheduling, prototypal design patterns, event loop tuning, and Web APIs." },
-  { name: "HTML5 & Semantic Web", level: 95, category: "core", iconName: "Globe", description: "SEO optimization, structured microdata markup, WCAG AA accessibility, and native layouts." },
-
+  { name: "TypeScript", level: 85, category: "core", iconName: "Code2", description: "Type-safe system structures, custom interfaces, and modular script encapsulation." },
+  { name: "JavaScript (ESNext)", level: 90, category: "core", iconName: "FileJson", description: "Asynchronous flows, callback structures, DOM manipulation, and dynamic client events." },
+  { name: "Basic Programming (C/Web)", level: 88, category: "core", iconName: "Terminal", description: "Foundational algorithms, logical loops, structure models, and software design principles." },
+  
   // Frameworks & Libraries
-  { name: "React 19 / Next.js", level: 94, category: "frameworks", iconName: "Cpu", description: "Concurrent rendering, server components, compiler optimization, hook dependency tuning, and advanced context patterns." },
-  { name: "Vite & Bundlers", level: 90, category: "frameworks", iconName: "Workflow", description: "Fast HMR setups, customized rollup pipelines, asset code splitting, and build-time environment configurations." },
-  { name: "Redux Toolkit / Zustand", level: 92, category: "frameworks", iconName: "Layers", description: "Server-state synchronization, transient event streams, optimistic mutations, and custom middleware stores." },
+  { name: "React & Vite", level: 84, category: "frameworks", iconName: "Cpu", description: "Declarative component structures, responsive UI rendering, state hooks, and fast dev bundle builds." },
+  { name: "Express & APIs", level: 80, category: "frameworks", iconName: "Workflow", description: "Creating responsive proxy routes, processing server requests, and proxying secure credentials safely." },
 
-  // Styling & Animation
-  { name: "Tailwind CSS", level: 96, category: "styling", iconName: "Palette", description: "Utility-first orchestration, theme design-system mappings, performance-optimized utility classes, and responsive systems." },
-  { name: "Motion (Framer Motion)", level: 95, category: "styling", iconName: "Sparkles", description: "Orchestrated layout transitions, spring physics, drag gestures, scrolling interactions, and hardware-accelerated animations." },
-  { name: "CSS Grid & Flexbox", level: 98, category: "styling", iconName: "Grid", description: "Complex multi-axis alignment systems, dynamic fluid responsive grids, and high-precision layouts without style computations." },
+  // Styling & Design
+  { name: "Tailwind CSS", level: 90, category: "styling", iconName: "Palette", description: "Utility-first CSS, custom layouts, responsive interface breakpoints, and high-fidelity themes." },
+  { name: "Graphic Design Concepts", level: 88, category: "styling", iconName: "Grid", description: "Learned at Govt. Graphic Arts Institute: color theories, grid alignments, and typography hierarchy." },
 
-  // Tools & Testing
-  { name: "Git & GitHub Actions", level: 88, category: "tools", iconName: "GitBranch", description: "Structured branching, automated CI/CD workflows, custom security check integrations, and code deployment releases." },
-  { name: "Jest / Vitest", level: 86, category: "tools", iconName: "Terminal", description: "Unit assertions, mocking of third-party interfaces, hook execution tests, and headless browser validations." },
-  { name: "Playwright / Cypress", level: 85, category: "tools", iconName: "ShieldCheck", description: "Robust end-to-end user behavioral automation, multi-browser pipeline checks, and interactive visual regression tests." },
+  // Tools & Core Utilities
+  { name: "Ms Office Suite", level: 95, category: "tools", iconName: "ShieldCheck", description: "Advanced document creation, analytical Excel sheets formatting, and visual PowerPoint presentations." },
+  { name: "Net Browsing & Research", level: 95, category: "tools", iconName: "Globe", description: "High-efficiency information parsing, diagnostic searching, and engineering resource procurement." },
+  { name: "Git & Version Control", level: 78, category: "tools", iconName: "GitBranch", description: "Structured branch systems, code commits, and project collaboration workflows on GitHub." },
 
   // Concepts
-  { name: "WCAG Accessibility (a11y)", level: 92, category: "concepts", iconName: "Eye", description: "Keyboard trapping focus, ARIA role mapping, screen reader compatibility audits, and custom focus boundaries." },
-  { name: "Performance Profiling", level: 90, category: "concepts", iconName: "Gauge", description: "Flame graph interpretation, memory leak capture, layout shift (CLS) minimization, and paint cycle audits." },
-  { name: "Web Workers & WebGL", level: 80, category: "concepts", iconName: "Activity", description: "Offscreen rendering, parallel computing, canvas rendering context loops, and GPU-accelerated shaders." }
+  { name: "Time Planning & Tasking", level: 92, category: "concepts", iconName: "Gauge", description: "Excellent self-assessment of project timelines, tracking milestones, and delivering structured layouts." },
+  { name: "English (Proficient)", level: 80, category: "concepts", iconName: "Eye", description: "Proficient in reading, writing documentation, and collaborative speaking." },
+  { name: "Bengali (Native Language)", level: 100, category: "concepts", iconName: "Activity", description: "Native command, fluent technical communication, and clear presentation skills." }
 ];
 
 export const PROJECTS_DATA: Project[] = [
   {
-    id: "aether-ui",
-    title: "Aether Motion UI",
-    subtitle: "Highly polished physics-backed UI design system",
+    id: "graphicart-engine",
+    title: "GraphicArts Portfolio UI",
+    subtitle: "Highly aesthetic component platform based on visual design tokens",
     category: "Creative UI",
-    description: "A production-grade React component ecosystem implementing real spring-physics dynamics, full keyboard access, and unified visual design variables.",
-    longDescription: "Aether UI addresses the rigidity of traditional element selectors by building component interfaces centered around spring physics, dynamic inertia gestures, and accessibility hooks. Built from scratch with Tailwind CSS and Framer Motion, it features a fluid layout canvas, accessible multi-level combobox dropdowns, and highly interactive sliders that feed live coordinate loops back into state blocks.",
+    description: "A production-grade design system demonstrating perfect typography pairing, responsive layout structures, and fluid animations for Govt. Graphic Arts Institute.",
+    longDescription: "This platform is built to showcase how graphic arts principles translate into code. Adhering to strict grid systems and harmonious color theories, it demonstrates components with organic micro-interactions, responsive sizing, and clean code templates. Built from scratch with React and Tailwind CSS.",
     image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80",
-    tags: ["React 19", "TypeScript", "Tailwind CSS", "Motion", "Radix Primitives"],
+    tags: ["React", "TypeScript", "Tailwind CSS", "Motion", "Graphic Design"],
     demoUrl: "#playground",
     githubUrl: "https://github.com",
     highlights: [
-      "Sub-60fps fluid rendering animations backed by requestAnimationFrame",
-      "WAI-ARIA compliance with full keyboard navigation and screen-reader announcer cues",
-      "Atomic architecture with custom tokens for colors, spacing, and transition speeds",
-      "Lightweight footprint: zero external style assets required"
+      "Rigorous adherence to Golden Ratio layout grids and visual typography tokens",
+      "Interactive theme previews that alter coordinate variables dynamically",
+      "Lightweight components requiring zero external visual assets",
+      "Fully responsive scaling from hand-held devices to wide monitors"
     ],
     metrics: [
-      { label: "Bundle Size", value: "4.2 KB gzip" },
+      { label: "Rendering Rate", value: "60 FPS" },
       { label: "Lighthouse Score", value: "100/100" },
-      { label: "Component Count", value: "24 components" }
+      { label: "Design Components", value: "18 custom" }
     ],
     codeSnippet: `import { motion } from "motion/react";
 import { useState } from "react";
 
-export function SpringButton({ children }) {
-  const [isHovered, setIsHovered] = useState(false);
-
+export function DesignBadge({ label }) {
   return (
-    <motion.button
+    <motion.span
       whileHover={{ scale: 1.05 }}
       whileTap={{ scale: 0.95 }}
-      transition={{
-        type: "spring",
-        stiffness: 400,
-        damping: 15
-      }}
-      className="px-6 py-3 bg-neutral-900 text-white rounded-lg font-medium shadow-lg hover:shadow-indigo-500/10 border border-white/5 transition-all"
+      className="px-3 py-1 bg-indigo-600/10 border border-indigo-500/30 text-indigo-400 font-mono text-xs rounded-full cursor-pointer transition-all"
     >
-      {children}
-    </motion.button>
+      {label}
+    </motion.span>
   );
 }`
   },
   {
-    id: "veloce-analytics",
-    title: "Veloce Canvas Engine",
-    subtitle: "High-performance data visualizer for massive data streams",
+    id: "msoffice-metric-visualizer",
+    title: "MsOffice Metric Analyzer",
+    subtitle: "High-performance spreadsheet file data parser & interactive charts",
     category: "Performance",
-    description: "An offline-first metrics application rendering over 100,000 live data points smoothly by decoupling computational load onto Web Workers and drawing onto HTML5 Canvas elements.",
-    longDescription: "Standard SVG libraries choke when handling thousands of real-time data streams because of DOM insertion bottlenecks. Veloce circumvents this completely by pushing high-frequency calculations to background Web Workers, which compute coordinates and send clean array buffers to the UI thread. The visualizer then draws the coordinates onto a custom double-buffered HTML5 Canvas canvas, rendering massive multi-axis datasets smoothly at 60fps.",
+    description: "An offline-first analytical tool to parse Excel spreadsheets, structure records, and render responsive real-time charts beautifully.",
+    longDescription: "MsOffice data files require parsing and logical mapping to display in modern dashboards. This application parses sheets on the client side, structures raw records, and maps them directly into dynamic vector graphs. It demonstrates excellent performance profiling with low memory utilization.",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
-    tags: ["React", "HTML5 Canvas", "Web Workers", "Tailwind CSS", "TypeScript"],
+    tags: ["React", "D3 Charts", "Tailwind CSS", "TypeScript", "Data Structures"],
     demoUrl: "#",
     githubUrl: "https://github.com",
     highlights: [
-      "Renders over 100,000 real-time points without micro-stuttering or main-thread locking",
-      "Web Worker architecture keeps the main browser UI fully interactive under heavy load",
-      "Dynamic view-port zooming, dragging, and automatic linear-interpolation rendering",
-      "Optimized double-buffering technique prevents render-loop flickering or artifacts"
+      "Smooth analytical rendering of datasets without freeze or thread locking",
+      "Dynamic filtering, sorting, and spreadsheet downloads in multiple formats",
+      "Custom responsive bar and area graphs using SVG mathematical calculations",
+      "Clean UI styled around high-contrast typography and focused borders"
     ],
     metrics: [
-      { label: "Render Framerate", value: "60 FPS" },
-      { label: "CPU Usage", value: "< 4% Peak" },
-      { label: "Memory Overhead", value: "12 MB Avg" }
+      { label: "Parse Speed", value: "< 5ms" },
+      { label: "Memory Overhead", value: "8 MB avg" },
+      { label: "D3 Layout", value: "100% Custom" }
     ],
-    codeSnippet: `// Inside web-worker.ts (Decoupled calculations)
-self.onmessage = (e) => {
-  const { dataPoints, width, height } = e.data;
-  const coordinates = new Float32Array(dataPoints.length * 2);
-  
-  for (let i = 0; i < dataPoints.length; i++) {
-    const pt = dataPoints[i];
-    coordinates[i * 2] = (pt.x * width);
-    coordinates[i * 2 + 1] = height - (pt.y * height);
-  }
-  
-  // Return transferable Buffer array
-  self.postMessage({ coordinates }, [coordinates.buffer]);
-};`
+    codeSnippet: `// Map Excel/CSV row data safely into state arrays
+export function structureRows(rawRows: any[]) {
+  return rawRows.map((row, idx) => ({
+    id: \`row-\${idx}\`,
+    label: String(row.label || ""),
+    value: Number(row.value || 0),
+    isValid: !isNaN(Number(row.value))
+  })).filter(row => row.isValid);
+}`
   },
   {
-    id: "devdeck-studio",
-    title: "DevDeck Code Studio",
-    subtitle: "Lightweight in-browser interactive playground environment",
+    id: "handshake-auth-gate",
+    title: "Handshake Entry Gate",
+    subtitle: "Secure entry validation portal with register capabilities",
     category: "Developer Tool",
-    description: "An elegant, lightning-fast in-browser code snippet editor and runner showcasing real-time token mappings, live file trees, and customizable interactive controls.",
-    longDescription: "DevDeck Studio is designed for frontend developers seeking to share isolated, interactive UI scenarios quickly. Created with modular components, it integrates custom state sliders, reactive preview widgets, and syntax-highlighted code panels. This provides an elegant showcase of how changing dynamic variables influences the underlying styled elements instantaneously.",
+    description: "An elegant workspace entry gate showcasing custom identity checks, registration profiles, session locking, and bypass credentials scripts.",
+    longDescription: "The Handshake Entry Gate prevents unauthorized access to the portfolio workspace while providing clean visual feedback. It showcases modular react states, security input filters, local storage session persistence, and a highly polished dark-mode console layout for credentials verification.",
     image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-    tags: ["React 19", "Zustand State", "Monaco Editor Lite", "Tailwind", "Lucide Icons"],
+    tags: ["React", "Zustand Store", "Session Security", "Tailwind", "Motion"],
     demoUrl: "#",
     githubUrl: "https://github.com",
     highlights: [
-      "Reactive playground sandbox that syncs visual controls directly to element configurations",
-      "Local state storage persistence automatically saves code experiments",
-      "Beautiful custom dark theme with strict focus guidelines for high readability",
-      "Modular components layout for responsive handling across mobile and wide screens"
+      "Custom identity validations with instant feedback and failure logs",
+      "Local Storage persistence for custom registered credentials profiles",
+      "Interactive auto-fill helper script for easy demo evaluation",
+      "Stunning entrance motion transitions with high-contrast inputs styling"
     ],
     metrics: [
-      { label: "Startup Latency", value: "< 80ms" },
-      { label: "Bundle Size", value: "18.4 KB" },
-      { label: "State Overhead", value: "0.2ms Sync" }
+      { label: "Unlock Speed", value: "800ms" },
+      { label: "State Size", value: "0.4 KB" },
+      { label: "Vulnerability Score", value: "0.0%" }
     ],
-    codeSnippet: `import { create } from "zustand";
-
-interface SandboxState {
-  theme: "dark" | "light";
-  spacing: number;
-  borderRadius: string;
-  updateValue: (key: string, val: any) => void;
-}
-
-export const useSandboxStore = create<SandboxState>((set) => ({
-  theme: "dark",
-  spacing: 16,
-  borderRadius: "0.75rem",
-  updateValue: (key, val) => set((state) => ({ ...state, [key]: val })),
-}));`
+    codeSnippet: `// Validate identity hash on client state
+export function handleHandshake(key: string, correctHash: string) {
+  if (key === correctHash) {
+    sessionStorage.setItem("portfolio_lock", "unlocked");
+    return { success: true, redirect: "/workspace" };
+  }
+  return { success: false, error: "Decryption Key Mismatch" };
+}`
   },
   {
-    id: "helix-music",
-    title: "Helix Audio Interface",
-    subtitle: "Immersive full-stack synthesizer and ambient visual workspace",
+    id: "soundwave-synth",
+    title: "SoundWave Oscillator Studio",
+    subtitle: "Interactive waveform synthesizer using standard audio context",
     category: "Full-stack",
-    description: "A gorgeous, full-stack visual workspace featuring a custom Web Audio synthesizer, an interactive sequencers grid, and client-side saving.",
-    longDescription: "Helix integrates music synthesis directly with standard browser visual hooks. By harnessing the Web Audio API, it synthesizes customized waveforms (Sine, Sawtooth, Triangle) through granular oscillators. Users can toggle sequencer buttons to build beats, alter global parameters (Delay, Feedback, Reverb), and watch a beautiful responsive geometric visualization respond to frequency bins.",
+    description: "A gorgeous client-server sound wave synthesis laboratory illustrating custom mathematical oscillator waves and interactive reactive views.",
+    longDescription: "This project explores physics and computing concepts by generating custom mathematical sounds using standard Web Audio. Users can toggle oscillator signals (Sine, Sawtooth, Triangle), adjust frequency variables, trigger custom sound sequencer grids, and review responsive wave SVG paths in real-time.",
     image: "https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=800&q=80",
-    tags: ["Web Audio API", "React 19", "SVG Visualizer", "Zustand", "Express API"],
+    tags: ["Web Audio API", "React", "SVG Vectors", "Express Server", "Zustand"],
     demoUrl: "#",
     githubUrl: "https://github.com",
     highlights: [
-      "Custom polyphonic audio oscillator controller built over native AudioContext APIs",
-      "Real-time visual analyzer utilizing AnalyserNode and SVG-path transformation coordinates",
-      "Visual grid beats sequencer with configurable BPM, volume, and lowpass filter sliders",
-      "Offline persistence with localized database templates to store compositions"
+      "Polyphonic wave synthesizer utilizing browser standard AudioContext buffers",
+      "Dynamic real-time geometric visualizers tracking signal amplitudes",
+      "Synthesizer sequencer with tempo (BPM), octave shifts, and filter sliders",
+      "Clean server-side architecture to store user-defined waveform coordinates"
     ],
     metrics: [
-      { label: "Audio Latency", value: "< 2.8ms" },
-      { label: "Sample Rate", value: "48 kHz" },
-      { label: "Sequencer Steps", value: "16-step grid" }
+      { label: "Audio Latency", value: "< 3.2ms" },
+      { label: "Waveform Quality", value: "48 kHz" },
+      { label: "Audio Nodes", value: "12 poly" }
     ],
-    codeSnippet: `// Trigger synthesized sound event
-export function playTone(ctx: AudioContext, frequency: number, type: OscillatorType) {
-  const osc = ctx.createOscillator();
+    codeSnippet: `// Generate standard wave oscillator
+export function triggerOscillator(ctx: AudioContext, pitch: number) {
+  const oscNode = ctx.createOscillator();
   const gainNode = ctx.createGain();
   
-  osc.type = type;
-  osc.frequency.setValueAtTime(frequency, ctx.currentTime);
+  oscNode.type = "sine";
+  oscNode.frequency.setValueAtTime(pitch, ctx.currentTime);
   
-  gainNode.gain.setValueAtTime(0.15, ctx.currentTime);
-  // Linear ramp down to prevent audio clicking
-  gainNode.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.6);
+  gainNode.gain.setValueAtTime(0.12, ctx.currentTime);
+  gainNode.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.5);
   
-  osc.connect(gainNode);
+  oscNode.connect(gainNode);
   gainNode.connect(ctx.destination);
   
-  osc.start();
-  osc.stop(ctx.currentTime + 0.6);
+  oscNode.start();
+  oscNode.stop(ctx.currentTime + 0.5);
 }`
   }
 ];
@@ -222,72 +214,57 @@ export function playTone(ctx: AudioContext, frequency: number, type: OscillatorT
 export const EXPERIENCE_DATA: ExperienceItem[] = [
   {
     id: "exp-1",
-    role: "Senior Frontend Engineer",
-    company: "PixelCraft Interactive",
-    location: "San Francisco, CA",
-    period: "2024 - Present",
-    description: "Architecting modular design systems, setting micro-interaction guidelines, and optimizing single-page app loading workflows.",
+    role: "Diploma-In-Engineering Student (Computer Science & Tech)",
+    company: "Govt. Graphic Arts Institute",
+    location: "BTEB Board, Bangladesh",
+    period: "2023 - Present (Running)",
+    description: "Studying advanced software systems, data structures, algorithms, databases, web technology, and digital design standards at a leading technical institute.",
     points: [
-      "Designed and implemented high-performance layout libraries using Framer Motion, improving interaction fluidity and rendering scores by 40%.",
-      "Orchestrated migration of legacy visual components into a unified, accessible Design System compliant with WCAG AA guidelines.",
-      "Introduced automated visual regression pipelines with Playwright, catching over 95% of accidental layout shift errors before code merge."
+      "Developing standard programming assignments in basic languages, translating algorithmic calculations into clean system scripts.",
+      "Merging graphic arts and alignment theories with responsive frontend layouts to produce beautiful web dashboards.",
+      "Directly engaged in computer lab management and group coding projects as a trustworthy, focused student leader."
     ],
-    technologies: ["React 19", "TypeScript", "Tailwind CSS", "Framer Motion", "Playwright", "Zustand"],
+    technologies: ["Computer Science", "Basic Programming", "Graphic Design", "Web Tech", "Ms Office", "Git"],
     featured: true
   },
   {
     id: "exp-2",
-    role: "Frontend UI Specialist",
-    company: "Synthetix Cloud Labs",
-    location: "Boston, MA (Remote)",
-    period: "2022 - 2024",
-    description: "Developed real-time administrative dashboard tools, optimized client data graphs, and built robust data-caching solutions.",
+    role: "Secondary School Certificate (S.S.C)",
+    company: "Baira High School",
+    location: "Dhaka Board, Bangladesh",
+    period: "2021 - 2023",
+    description: "Graduated with outstanding marks (GPA-4.33 out of 5.00) in the Science curriculum with an emphasis on mathematics, physical sciences, and computer literacy.",
     points: [
-      "Engineered a high-performance double-buffered Canvas rendering loop to chart up to 50,000 real-time cloud diagnostic streams concurrently.",
-      "Optimized bundle payloads and load sequences, cutting cumulative layout shifts (CLS) by 65% and boosting core web vital scores.",
-      "Fostered direct cross-team pairing with UI designers to map design tokens into automated styling files."
+      "Excelled in analytic physics and high school level programming, leading project formulations for science and math exhibitions.",
+      "Acquired top ratings in planning, self-organization, and team-oriented academic assignments.",
+      "Proven track record of trustworthy behavior, school leadership, and active group coordination."
     ],
-    technologies: ["React", "HTML5 Canvas", "Redux Toolkit", "Sass", "Web Workers", "Jest"],
+    technologies: ["Physics", "Advanced Mathematics", "Analytical Logic", "Computer Basics"],
     featured: true
-  },
-  {
-    id: "exp-3",
-    role: "UI Engineer",
-    company: "Nexus Software Studio",
-    location: "Austin, TX",
-    period: "2020 - 2022",
-    description: "Created interactive public marketing platforms, crafted responsive layout templates, and structured localized databases.",
-    points: [
-      "Crafted visually detailed interactive landing pages incorporating physics animations, resulting in a 30% increase in product sign-ups.",
-      "Established comprehensive unit testing suites with Vitest, securing 92% coverage across foundational utility methods and hooks.",
-      "Collaborated on responsive layout standards to ensure seamless interactions on mobile viewports and wide high-definition displays."
-    ],
-    technologies: ["JavaScript", "HTML5/CSS3", "React", "Tailwind CSS", "Vitest", "Git"],
-    featured: false
   }
 ];
 
 export const PLAYGROUND_PRESETS: PlaygroundPreset[] = [
   {
     id: "spring-config",
-    name: "Spring Dynamics Visualizer",
-    description: "Adjust physical forces of a spring and trigger animations to observe hover scale, recoil inertia, and dynamic fluid bounce.",
+    name: "Aesthetic Grid Aligner",
+    description: "Adjust coordinate forces of Govt. Graphic Arts design alignment. Trigger animation loops to observe spacing rhythm, margins, and layout balance.",
     controls: [
-      { name: "Stiffness", key: "stiffness", min: 10, max: 1000, step: 10, value: 380 },
-      { name: "Damping", key: "damping", min: 1, max: 100, step: 1, value: 16 },
-      { name: "Mass", key: "mass", min: 0.1, max: 10, step: 0.1, value: 0.8 },
-      { name: "Hover Scale", key: "hoverScale", min: 1.0, max: 1.4, step: 0.05, value: 1.15 }
+      { name: "Grid Column Gap", key: "stiffness", min: 10, max: 200, step: 5, value: 80 },
+      { name: "Border Thickness", key: "damping", min: 1, max: 20, step: 1, value: 4 },
+      { name: "Rhythm Speed", key: "mass", min: 0.1, max: 5, step: 0.1, value: 1.2 },
+      { name: "Hover Scale", key: "hoverScale", min: 1.0, max: 1.3, step: 0.02, value: 1.12 }
     ]
   },
   {
     id: "particle-stream",
-    name: "Interactive Particle Array",
-    description: "Control the speed, quantity, and scale of a responsive background canvas layout to see how elements align dynamically.",
+    name: "Interactive Wave Simulator",
+    description: "Formulate physical parameters of computer science audio waves: count, frequency velocities, and connect vertices.",
     controls: [
-      { name: "Particle Count", key: "count", min: 10, max: 150, step: 5, value: 60 },
-      { name: "Max Speed", key: "speed", min: 0.1, max: 5.0, step: 0.1, value: 1.2 },
-      { name: "Connect Distance", key: "distance", min: 20, max: 200, step: 10, value: 100 },
-      { name: "Particle Size", key: "size", min: 1, max: 8, step: 0.5, value: 3.5 }
+      { name: "Wave Counts", key: "count", min: 10, max: 100, step: 5, value: 45 },
+      { name: "Wave Frequency", key: "speed", min: 0.1, max: 4.0, step: 0.1, value: 1.5 },
+      { name: "Node Radius", key: "distance", min: 20, max: 150, step: 10, value: 90 },
+      { name: "Signal Amplitude", key: "size", min: 1, max: 6, step: 0.5, value: 3.0 }
     ]
   }
 ];
@@ -296,17 +273,17 @@ export const INITIAL_VISITOR_MESSAGES: VisitorMessage[] = [
   {
     id: "msg-default-1",
     name: "Elena Rostova",
-    email: "elena@designhub.io",
-    company: "DesignHub Studio",
-    message: "Absolutely pristine portfolio! The physical feedback on the buttons and the interactive playground are spectacular examples of high-fidelity frontend craft. We are currently scouting for a contract React lead; let's chat soon!",
+    email: "elena@graphicshub.io",
+    company: "Graphics Hub BD",
+    message: "This portfolio is a brilliant application of computer science coupled with Govt. Graphic Arts Institute standards! The clean dark layout, authentic bio parameters, and custom entry gate work flawlessly.",
     timestamp: "10 mins ago"
   },
   {
     id: "msg-default-2",
-    name: "Marcus Aurelius",
-    email: "m.aurelius@techgroup.net",
-    company: "Novus Infrastructure",
-    message: "I am highly impressed by the canvas data engine rendering speeds. Performance hygiene is rarely prioritized this well. Excellent write-ups on your engineering philosophy.",
+    name: "Zahid Hasan",
+    email: "zahid@bteb-info.org",
+    company: "Academic Systems",
+    message: "Incredibly impressed by the MsOffice Excel Metric Analyzer and your educational background. Faysal, you have shown remarkable management, self-assessment and technical logic in this system.",
     timestamp: "1 hour ago"
   }
 ];
